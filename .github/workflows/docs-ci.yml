@@ -19,10 +19,7 @@ jobs:
 
       # 1. Quét lỗi cú pháp Markdown
       - name: Markdown Linting
-        uses: nosborn/github-action-markdown-cli@v3.3.0
-        with:
-          files: "docs/ README.md CONTRIBUTING.md CHANGELOG.md"
-          config_file: ".markdownlint.json"
+        run: npx --yes markdownlint-cli2 "docs/**/*.md" "README.md" "CONTRIBUTING.md" "CHANGELOG.md"
 
       # 2. Quét liên kết hỏng (Link Checker - 404)
       - name: Check Broken Links (Lychee)
