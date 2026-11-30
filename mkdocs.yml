@@ -1,0 +1,36 @@
+site_name: PyDataClean Documentation
+site_url: https://trankhahao7.github.io/pydataclean/
+repo_url: https://github.com/trankhahao7/pydataclean
+repo_name: trankhahao7/pydataclean
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Trang chủ: index.md
+  - 🎓 Tutorials:
+      - Bài học đầu tiên: tutorials/first-clean.md
+  - 💡 How-To Guides:
+      - Xử lý Null tùy chỉnh: how-to/handle-custom-null.md
+  - 📖 Technical Reference:
+      - AutoCleaner API: reference/api-autocleaner.md
+  - 🧠 Explanation:
+      - Kiến trúc & Thuật toán: explanation/architecture-design.md
